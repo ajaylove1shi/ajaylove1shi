@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-I'm a **Senior Software Engineer** with **6+ years of experience** building scalable, high-performance web applications for global clients across **India, USA, and UK**.
+I'm a **Senior Software Engineer** building scalable, high-performance web applications for global clients across **India, USA, and UK**.
 
 I specialize in **WordPress (Theme, Plugin, Gutenberg, WP VIP)**, **PHP / Laravel**, **Node.js / Express.js**, and **React.js** — delivering production-grade multilingual platforms for industries like EdTech, Logistics, Hospitality, and eCommerce.
 
